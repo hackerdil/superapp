@@ -1,0 +1,38 @@
+name: User Story
+description: Describe a user need and how to verify that it has been met.
+body:
+  - type: textarea
+    id: user-story
+    attributes:
+      label: User Story
+      placeholder: "As a [role], I want [goal] so that [benefit]."
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      placeholder: Describe the context, scope, and expected behavior.
+    validations:
+      required: true
+
+  - type: textarea
+    id: tasks
+    attributes:
+      label: Tasks
+      placeholder: |
+        - [ ] Describe the first task.
+        - [ ] Describe the next task.
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance Criteria
+      placeholder: |
+        - [ ] Describe a testable outcome.
+        - [ ] Add any other conditions for completion.
+    validations:
+      required: true
